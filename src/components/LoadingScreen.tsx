@@ -245,7 +245,7 @@ export default function LoadingScreen() {
                 style={{ filter: 'url(#chroma-key)' }}
               >
                 <img 
-                  src="/images/kawaii_cake_walking.png"
+                  src="/magical-bakery/images/kawaii_cake_walking.png"
                   alt="Kawaii Cake"
                   className="w-full h-full object-contain"
                 />
@@ -276,7 +276,7 @@ export default function LoadingScreen() {
                 style={{ filter: 'url(#chroma-key)' }}
               >
                 <img 
-                  src="/images/kawaii_ice_cream_walking.png"
+                  src="/magical-bakery/images/kawaii_ice_cream_walking.png"
                   alt="Kawaii Ice Cream"
                   className="w-full h-full object-contain"
                 />
@@ -307,7 +307,7 @@ export default function LoadingScreen() {
                 style={{ filter: 'url(#chroma-key)' }}
               >
                 <img 
-                  src="/images/kawaii_cookie_walking.png"
+                  src="/magical-bakery/images/kawaii_cookie_walking.png"
                   alt="Kawaii Cookie"
                   className="w-full h-full object-contain"
                 />

@@ -187,7 +187,7 @@ export default function CategoryTransition() {
                 style={{ filter: 'url(#chroma-key-transition)' }}
               >
                 <img 
-                  src="/images/kawaii_cake_waving.png"
+                  src="/magical-bakery/images/kawaii_cake_waving.png"
                   alt="Waving Kawaii Cake"
                   className="w-full h-full object-contain"
                 />
