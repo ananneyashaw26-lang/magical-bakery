@@ -114,7 +114,7 @@ export default function DessertBuilderSection() {
           transition={{ duration: 0.8 }}
         >
           <span className="text-sm font-bold uppercase tracking-[0.25em] text-[#FF8DA1] mb-3 block">
-            🪄 Baker's Workshop
+            🪄 Baker&apos;s Workshop
           </span>
           <h2 className="text-4xl md:text-6xl font-black font-[var(--font-playfair)] text-[#4E3629]">
             Magical <span className="text-[#FF8DA1]">Recipe Book</span>
@@ -404,7 +404,7 @@ export default function DessertBuilderSection() {
                   ✍️ SECRET BAKER NOTES
                 </h4>
                 <p className="text-xs font-bold text-[#FF8DA1] font-[var(--font-playfair)] italic">
-                  "Double the stardust sparkles, fold the cream clouds twice, bake at exactly 350° cloud degrees."
+                  &quot;Double the stardust sparkles, fold the cream clouds twice, bake at exactly 350° cloud degrees.&quot;
                 </p>
                 {selectedToppings.length > 0 && (
                   <div className="mt-2 flex flex-wrap gap-1 text-[9px] font-bold text-chocolate/40 font-mono">

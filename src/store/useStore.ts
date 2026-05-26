@@ -17,7 +17,7 @@ export interface CartItem extends Product {
   quantity: number;
 }
 
-export interface WishlistItem extends Product {}
+export type WishlistItem = Product;
 
 interface StoreState {
   // Theme

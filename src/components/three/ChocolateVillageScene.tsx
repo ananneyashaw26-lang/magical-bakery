@@ -389,8 +389,11 @@ function CandyParticles() {
   const positions = useMemo(() => {
     const pos = new Float32Array(count * 3);
     for (let i = 0; i < count; i++) {
+      // eslint-disable-next-line react-hooks/purity
       pos[i * 3] = (Math.random() - 0.5) * 20;
+      // eslint-disable-next-line react-hooks/purity
       pos[i * 3 + 1] = Math.random() * 10;
+      // eslint-disable-next-line react-hooks/purity
       pos[i * 3 + 2] = (Math.random() - 0.5) * 20;
     }
     return pos;
